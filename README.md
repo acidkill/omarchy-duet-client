@@ -1,5 +1,9 @@
 # Duet Client
 
+[![Omarchy Marketplace – Verified snapshot](https://img.shields.io/badge/Omarchy%20Marketplace-Verified%20snapshot-238636)](https://plugins.omarchy.org/plugin.html?id=acidkill.duet)
+
+[Duet Client in the Omarchy Marketplace](https://plugins.omarchy.org/plugin.html?id=acidkill.duet) lists the verified plugin v0.2.0 snapshot [c2892e9](https://github.com/acidkill/omarchy-duet-client/commit/c2892e91339e85bec47006ed85b43024a88cad54). The badge does not attest to newer plugin commits or the separate engine.
+
 **Version 1.0.0** · Duet Client contributors · 2026-12-09 · HADS 1.0.0
 
 ## AI READING INSTRUCTION
@@ -86,7 +90,7 @@ Plugin removal does not uninstall the companion engine.
 ## 7. Scope
 
 **[NOTE]**
-This is an early source release of an independent community plugin. It is not yet listed in the Omarchy catalog. See the [engine's compatibility notes](https://github.com/acidkill/duet-client#3-compatibility-and-support) for the hardware results and limitations.
+The catalog uses manual setup. Install the companion engine before enabling the plugin. See the [engine's compatibility notes](https://github.com/acidkill/duet-client#3-compatibility-and-support) for hardware results and limitations.
 
 ## 8. Changelog
 
