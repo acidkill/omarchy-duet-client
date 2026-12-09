@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "acidkill.duet",
+  "name": "Duet Client",
+  "version": "0.2.0",
+  "author": "acidkill",
+  "description": "Use an iPad as a wired second display from the Omarchy bar.",
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "BarWidget.qml"
+  },
+  "barWidget": {
+    "displayName": "Duet Client",
+    "description": "Control your wired iPad display",
+    "category": "Tools",
+    "allowMultiple": false,
+    "defaultSection": "right"
+  },
+  "license": "MIT"
+}
